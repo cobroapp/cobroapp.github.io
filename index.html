@@ -198,16 +198,16 @@
         <h1>Tus préstamos y cobranzas del día, en orden.</h1>
         <p class="bajada">Registra clientes, sigue tu ruta y cobra con un toque. En el celular y en la computadora, con los mismos datos.</p>
         <div class="botones">
-          <a class="boton lleno js-apk" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.5.0/CobroApp-1.5.0.apk">
+          <a class="boton lleno js-apk" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.6.0/CobroApp-1.6.0.apk">
             <svg aria-hidden="true"><use href="#i-android"/></svg>
             <span>Descargar para Android<small class="js-peso-apk">APK · 67 MB</small></span>
           </a>
-          <a class="boton borde js-exe" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.5.0/CobroApp-Setup-1.5.0.exe">
+          <a class="boton borde js-exe" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.6.0/CobroApp-Setup-1.6.0.exe">
             <svg aria-hidden="true"><use href="#i-windows"/></svg>
             <span>Descargar para Windows<small class="js-peso-exe">Instalador · 12 MB</small></span>
           </a>
         </div>
-        <p class="version">Versión <span class="js-version">1.5.0</span>. Incluye 7 días de prueba gratis.</p>
+        <p class="version">Versión <span class="js-version">1.6.0</span>. Incluye 7 días de prueba gratis.</p>
       </div>
 
       <div class="telefono" aria-hidden="true">
@@ -251,7 +251,7 @@
             <li>Si el celular lo pide, permite <b>instalar apps de esta fuente</b>.</li>
             <li>Toca <b>Instalar</b> y abre CobroApp.</li>
           </ol>
-          <a class="boton lleno js-apk" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.5.0/CobroApp-1.5.0.apk">
+          <a class="boton lleno js-apk" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.6.0/CobroApp-1.6.0.apk">
             <svg aria-hidden="true"><use href="#i-bajar"/></svg>
             <span>Descargar APK<small class="js-peso-apk">APK · 67 MB</small></span>
           </a>
@@ -270,7 +270,7 @@
             <li>Si Windows muestra un aviso azul, elige <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</li>
             <li>Sigue los pasos y abre CobroApp desde el escritorio.</li>
           </ol>
-          <a class="boton lleno js-exe" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.5.0/CobroApp-Setup-1.5.0.exe">
+          <a class="boton lleno js-exe" href="https://github.com/elioshemdev/cobroapp-releases/releases/download/v1.6.0/CobroApp-Setup-1.6.0.exe">
             <svg aria-hidden="true"><use href="#i-bajar"/></svg>
             <span>Descargar instalador<small class="js-peso-exe">Instalador · 12 MB</small></span>
           </a>
@@ -338,14 +338,14 @@
 
 <footer>
   <div class="envoltura">
-    <span>CobroApp · <span class="js-version">1.5.0</span></span>
+    <span>CobroApp · <span class="js-version">1.6.0</span></span>
     <span>CobroApp organiza tus cobranzas; no presta dinero.</span>
   </div>
 </footer>
 
 <script>
   // Point every button at the newest release, so publishing a new version
-  // needs no change here. If GitHub doesn't answer, the 1.5.0 links stay.
+  // needs no change here. If GitHub doesn't answer, the 1.6.0 links stay.
   fetch('https://api.github.com/repos/elioshemdev/cobroapp-releases/releases/latest')
     .then(r => r.ok ? r.json() : Promise.reject())
     .then(rel => {
